@@ -17,7 +17,7 @@ Hardware (steppers, MCUs, Beacon, heaters, fans) stays in each printer's own `co
 |---|---|
 | `common.cfg` | Entry point: includes the rest; `sensors.cfg` only when `filament_sensor: true` |
 | `print.cfg` | PRINT_START, PRINT_END, CANCEL_PRINT, SQUIGGLY_PURGE, PARK/CENTER_NOZZLE, WIPE_NOZZLE |
-| `filament.cfg` | PAUSE/RESUME, M600, LOAD/UNLOAD/PURGE_FILAMENT, COLD_PULL, PREHEAT, HEATSOAK |
+| `filament.cfg` | Pause park settings (Fluidd PAUSE/RESUME), LOAD/UNLOAD/PURGE_FILAMENT, COLD_PULL, PREHEAT, HEATSOAK |
 | `lights.cfg` | LED effects (heater gauges, nozzle flame, print progress, cool-down, part ready) |
 | `mpc.cfg` | Per-material MPC filament feed-forward |
 | `heater.cfg`, `spoolman.cfg`, `sensors.cfg` | SET_CHAMBER, Spoolman spool, filament sensors |
