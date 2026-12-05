@@ -42,7 +42,7 @@ Hardware (steppers, MCUs, Beacon, heaters, fans) stays in each printer's own `co
 | `lights.cfg` | LED effects (heater gauges, nozzle flame, print progress, cool-down, part ready) |
 | `mpc.cfg` | Per-material MPC filament feed-forward (`_SET_MPC_MATERIAL`, called by PRINT_START) |
 | `heater.cfg`, `spoolman.cfg`, `sensors.cfg` | SET_CHAMBER, Spoolman spool, filament sensors |
-| `helpers.cfg`, `diag.cfg` | BACKUP_CFG, manual calibration macros (PA, flow, Beacon soak, mesh check), TEST_SPEED, _SEARCH_VARS |
+| `helpers.cfg`, `diag.cfg` | BACKUP_CFG, manual calibration macros (PA, Beacon soak, mesh check), TEST_SPEED, _SEARCH_VARS |
 
 ## Editing
 
@@ -58,7 +58,6 @@ Some macros are adapted from other people's work:
 
 | Macro | File | Source |
 |---|---|---|
-| `FLOW_MULTIPLIER_CALIBRATION`, `COMPUTE_FLOW_MULTIPLIER` | `helpers.cfg` | Frix_x, [Klippain](https://github.com/Frix-x/klippain) (GPL-3.0) |
 | `PRESSURE_ADVANCE_CALIBRATION` | `helpers.cfg` | community PA calibration macro, based on DonStauffer's method on the [Duet3D forum](https://forum.duet3d.com/topic/25161/my-pressure-advance-calibration) |
 | `SQUIGGLY_PURGE` (adaptive placement) | `print.cfg` | derived from kyleisah's [KAMP](https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging) (GPL-3.0) |
 | `TEST_SPEED` | `diag.cfg` | Andrew Ellis, [Print Tuning Guide](https://github.com/AndrewEllis93/Print-Tuning-Guide) |
@@ -67,4 +66,4 @@ Some macros are adapted from other people's work:
 
 ## License
 
-GPL-3.0 (see `LICENSE`), matching the GPL-3.0 sources above and Klipper/Kalico.
+GPL-3.0 (see `LICENSE`), matching KAMP (GPL-3.0) and Klipper/Kalico.
