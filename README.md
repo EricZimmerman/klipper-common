@@ -48,6 +48,7 @@ Hardware (steppers, MCUs, Beacon, heaters, fans) stays in each printer's own `co
 
 - Edit in Fluidd (the `common` folder) or in this repository. `BACKUP_CFG` on the printer you edited commits and pushes `common/` too. The other printers then update `klipper-common` from Fluidd's update panel and restart Klipper.
 - `{! var !}` and `{!% if ... %!}` are Kalico include templates, rendered when the config loads. Macros keep their normal `{ }` / `{% %}` Jinja. Never write the include delimiters inside a comment, because Kalico parses comments too.
+- Inside a macro, indent the `{!% if %!}` / `{!% endif %!}` lines like the code around them and indent what they wrap one level more (a rendered tag is just a blank line there). At the top level of a file (like `common.cfg` around `[include sensors.cfg]`) they stay at column 0, because section headers can't be indented.
 - Include variables are text: compare with `== "true"`, and use `|float` for numbers.
 - A new variable needs a value in all three `printer.cfg` files, or Klipper won't start.
 - Changes need a Klipper restart. `RELOAD_GCODE_MACROS` doesn't re-render includes.
