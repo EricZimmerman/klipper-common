@@ -43,6 +43,7 @@ Hardware (steppers, MCUs, Beacon, heaters, fans) stays in each printer's own `co
 | `mpc.cfg` | Per-material MPC filament feed-forward (`_SET_MPC_MATERIAL`, called by PRINT_START) |
 | `heater.cfg`, `spoolman.cfg`, `sensors.cfg` | SET_CHAMBER, Spoolman spool, filament sensors |
 | `helpers.cfg`, `diag.cfg` | BACKUP_CFG, manual calibration macros (PA, Beacon soak, mesh check), TEST_SPEED, _SEARCH_VARS |
+| `orca/` | OrcaSlicer presets (printer, process, filament) for all three printers; see `orca/README.md`. Not loaded by Klipper. |
 
 ## Editing
 
