@@ -51,3 +51,20 @@ Hardware (steppers, MCUs, Beacon, heaters, fans) stays in each printer's own `co
 - Include variables are text: compare with `== "true"`, and use `|float` for numbers.
 - A new variable needs a value in all three `printer.cfg` files, or Klipper won't start.
 - Changes need a Klipper restart. `RELOAD_GCODE_MACROS` doesn't re-render includes.
+
+## Credits
+
+Some macros are adapted from other people's work:
+
+| Macro | File | Source |
+|---|---|---|
+| `FLOW_MULTIPLIER_CALIBRATION`, `COMPUTE_FLOW_MULTIPLIER` | `helpers.cfg` | Frix_x, [Klippain](https://github.com/Frix-x/klippain) (GPL-3.0) |
+| `PRESSURE_ADVANCE_CALIBRATION` | `helpers.cfg` | community PA calibration macro, based on DonStauffer's method on the [Duet3D forum](https://forum.duet3d.com/topic/25161/my-pressure-advance-calibration) |
+| `SQUIGGLY_PURGE` (adaptive placement) | `print.cfg` | derived from kyleisah's [KAMP](https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging) (GPL-3.0) |
+| `TEST_SPEED` | `diag.cfg` | Andrew Ellis, [Print Tuning Guide](https://github.com/AndrewEllis93/Print-Tuning-Guide) |
+| LED effects | `lights.cfg` | uses Julian Schill's [klipper-led_effect](https://github.com/julianschill/klipper-led_effect) |
+| Platform | | [Kalico](https://github.com/KalicoCrew/kalico) (Klipper fork), [Beacon](https://beacon3d.com) probe |
+
+## License
+
+GPL-3.0 (see `LICENSE`), matching the GPL-3.0 sources above and Klipper/Kalico.
