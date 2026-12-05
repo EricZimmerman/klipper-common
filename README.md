@@ -11,6 +11,27 @@ mesh: false
 ...
 ```
 
+## Where to adjust what
+
+| Setting | Where | Notes |
+|---|---|---|
+| Base first-layer Z offset | `z_offset` in the printer's `printer.cfg` | Applied in PRINT_START after the nozzle is at print temperature. + = higher. Babystep live, then write the total here. |
+| Per-filament Z offset | Orca filament preset → Advanced → Filament start G-code: `SET_GCODE_OFFSET Z_ADJUST=<mm> MOVE=1` | Orca emits it right after PRINT_START, so it adds to `z_offset`. Presets are per printer (`24 …`, `K3 …`). |
+| Chamber target | Orca filament preset (chamber temperature) → `CHAMBER=`; `chamber_default` when none is sent | PRINT_START starts within 10 C of it (PPS-CF waits for the full target) and turns the chamber heater off while probing. |
+| Bed / nozzle temperature | Orca filament preset → `BED=` / `EXTRUDER=` | |
+| MPC filament feed-forward (density, heat capacity) | `mpc.cfg` table, keyed by Orca's filament type (`MATERIAL=`) | Unknown types fall back to the `[extruder]` values. |
+| Leveling, mesh on/off, mesh deviation check | `leveling`, `mesh`, `mesh_max_deviation` in `printer.cfg` | Mesh points, speed, Beacon mesh options: the printer's `config/bed_mesh.cfg` / `config/beacon.cfg`. |
+| Purge line | `SQUIGGLY_PURGE` parameters in `print.cfg` (call in PRINT_START) | Adaptive: placed next to the first layer's objects. |
+| Park position (PARK_NOZZLE, PAUSE) | `park_x`, `park_y` in `printer.cfg` | PAUSE lifts 5 mm first (`_CLIENT_VARIABLE` in `filament.cfg`). |
+| End of print lift / retract | `end_lift`, `end_retract` in `printer.cfg` | |
+| Nozzle brush wipe | `nozzle_brush` in `printer.cfg`; motion in `WIPE_NOZZLE` (`print.cfg`) | |
+| Filament sensors | `filament_sensor` in `printer.cfg`; sensor names `switch_sensor` / `encoder_sensor` (`sensors.cfg`) | On only while printing. |
+| Pressure advance, retraction, flow | Orca filament preset | Klipper's `pressure_advance` is only a fallback; `[firmware_retraction]` is not used. |
+| Speeds / accelerations | Orca process + printer preset, capped by `max_accel` / `square_corner_velocity` in the printer's `config/printer.cfg` | Orca's caps and jerk match Klipper's. |
+| Hardware (pins, steppers, heaters, MPC model values, Beacon) | the printer's own `config/*.cfg` | MPC values are written there by hand after `MPC_CALIBRATE`. |
+
+Kalico bug (2026-05 build): `MPC_CALIBRATE` crashes when `[mpc_block_temperature]` / `[mpc_ambient_temperature]` exist. Comment them out in the printer's `config/temp_sensors.cfg` while calibrating, then restore them.
+
 Hardware (steppers, MCUs, Beacon, heaters, fans) stays in each printer's own `config/` folder and repository.
 
 | File | What |
@@ -19,9 +40,9 @@ Hardware (steppers, MCUs, Beacon, heaters, fans) stays in each printer's own `co
 | `print.cfg` | PRINT_START, PRINT_END, CANCEL_PRINT, SQUIGGLY_PURGE, PARK/CENTER_NOZZLE, WIPE_NOZZLE |
 | `filament.cfg` | Pause park settings (Fluidd PAUSE/RESUME), LOAD/UNLOAD/PURGE_FILAMENT, COLD_PULL, PREHEAT, HEATSOAK |
 | `lights.cfg` | LED effects (heater gauges, nozzle flame, print progress, cool-down, part ready) |
-| `mpc.cfg` | Per-material MPC filament feed-forward |
+| `mpc.cfg` | Per-material MPC filament feed-forward (`_SET_MPC_MATERIAL`, called by PRINT_START) |
 | `heater.cfg`, `spoolman.cfg`, `sensors.cfg` | SET_CHAMBER, Spoolman spool, filament sensors |
-| `helpers.cfg`, `diag.cfg` | BACKUP_CFG, calibration helpers, TEST_SPEED |
+| `helpers.cfg`, `diag.cfg` | BACKUP_CFG, manual calibration macros (PA, flow, Beacon soak, mesh check), TEST_SPEED, _SEARCH_VARS |
 
 ## Editing
 
