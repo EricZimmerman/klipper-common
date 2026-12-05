@@ -183,7 +183,7 @@
         "0"
     ],
     "filament_start_gcode": [
-        "; Filament gcode\n"
+        "; Per-filament Z: added to the printer's z_offset from PRINT_START (+ = higher, - = more squish)\nSET_GCODE_OFFSET Z_ADJUST=0.000 MOVE=1\n"
     ],
     "filament_toolchange_delay": [
         "0"
@@ -225,7 +225,7 @@
     "idle_temperature": [
         "0"
     ],
-    "inherits": "Voron Generic ABS",
+    "inherits": "Generic ABS @System",
     "internal_bridge_fan_speed": [
         "-1"
     ],

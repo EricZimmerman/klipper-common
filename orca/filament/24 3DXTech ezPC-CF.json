@@ -224,7 +224,7 @@
     "idle_temperature": [
         "0"
     ],
-    "inherits": "Voron Generic TPU",
+    "inherits": "Generic PC @System",
     "internal_bridge_fan_speed": [
         "-1"
     ],

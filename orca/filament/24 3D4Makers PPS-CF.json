@@ -644,7 +644,7 @@
     "idle_temperature": [
         "0"
     ],
-    "inherits": "Generic TPU @System",
+    "inherits": "Generic PPA-CF @System",
     "initial_layer_fan_speed": [
         "-1"
     ],

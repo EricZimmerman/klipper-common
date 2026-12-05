@@ -25,8 +25,11 @@ profiles that ship with Orca.
   printer's base `z_offset` (+ = higher).
 - Z-hop: 0.4 Slope Lift on all three printers.
 
-The 24 Fusion ABS-HT presets are fully calibrated (flow, PA, retraction, first layer, dimensions); the other
-filaments and printers are starting points.
+Filament presets inherit Orca's generic preset for their material (`Generic ABS`, `Generic ASA`, `Generic PC`;
+PPS-CF uses `Generic PPA-CF`, the closest high-temperature CF profile). The 24 presets are the reference: 24 Fusion
+ABS-HT is fully calibrated (temperature, flow, PA with an adaptive table, retraction, first layer, dimensions). The
+K3 and PB filament presets start as copies of the 24's, to be tuned per printer; the PB keeps its own PA, flow, max
+volumetric speed, chamber and fan values (0.4 nozzle, different hotend and enclosure).
 
 ## Restore
 

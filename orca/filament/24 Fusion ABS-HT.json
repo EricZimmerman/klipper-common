@@ -94,7 +94,7 @@
     "hot_plate_temp": [
         "105"
     ],
-    "inherits": "Generic ASA @System",
+    "inherits": "Generic ABS @System",
     "name": "24 Fusion ABS-HT",
     "nozzle_temperature": [
         "295",
@@ -172,5 +172,23 @@
         "0",
         "0",
         "0"
+    ],
+    "cool_plate_temp": [
+        "0"
+    ],
+    "cool_plate_temp_initial_layer": [
+        "0"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "90"
+    ],
+    "fan_cooling_layer_time": [
+        "35"
+    ],
+    "nozzle_temperature_range_high": [
+        "280"
+    ],
+    "filament_start_gcode": [
+        "; Per-filament Z: added to the printer's z_offset from PRINT_START (+ = higher, - = more squish)\nSET_GCODE_OFFSET Z_ADJUST=0.000 MOVE=1\n"
     ]
 }

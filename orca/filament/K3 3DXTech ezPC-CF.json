@@ -21,7 +21,7 @@
         "70"
     ],
     "chamber_temperature": [
-        "65"
+        "70"
     ],
     "close_fan_the_first_x_layers": [
         "3"
@@ -31,7 +31,7 @@
     ],
     "compatible_printers_condition": "",
     "compatible_prints": [
-        "K3 0.20mm PC-CF"
+        "24 0.20mm PC-CF"
     ],
     "compatible_prints_condition": "",
     "complete_print_exhaust_fan_speed": [
@@ -44,7 +44,7 @@
         "110"
     ],
     "default_filament_colour": [
-        "#C0C0C0"
+        "#000000"
     ],
     "dont_slow_down_outer_wall": [
         "0"
@@ -73,15 +73,6 @@
     "fan_min_speed": [
         "20"
     ],
-    "filament_adaptive_volumetric_speed": [
-        "0"
-    ],
-    "filament_adhesiveness_category": [
-        "0"
-    ],
-    "filament_change_length": [
-        "10"
-    ],
     "filament_cooling_final_speed": [
         "3.4"
     ],
@@ -104,31 +95,10 @@
         "1.75"
     ],
     "filament_end_gcode": [
-        "; filament end gcode \n\n"
-    ],
-    "filament_extruder_variant": [
-        "Direct Drive Standard"
+        "; filament end gcode \nM106 P3 S0\n"
     ],
     "filament_flow_ratio": [
         "0.927"
-    ],
-    "filament_flush_temp": [
-        "0"
-    ],
-    "filament_flush_volumetric_speed": [
-        "0"
-    ],
-    "filament_ironing_flow": [
-        "nil"
-    ],
-    "filament_ironing_inset": [
-        "nil"
-    ],
-    "filament_ironing_spacing": [
-        "nil"
-    ],
-    "filament_ironing_speed": [
-        "nil"
     ],
     "filament_is_support": [
         "0"
@@ -159,9 +129,6 @@
     ],
     "filament_notes": [
         ""
-    ],
-    "filament_printable": [
-        "3"
     ],
     "filament_ramming_parameters": [
         "120 100 6.6 6.8 7.2 7.6 7.9 8.2 8.7 9.4 9.9 10.0| 0.05 6.6 0.45 6.8 0.95 7.8 1.45 8.3 1.95 9.7 2.45 10 2.95 7.6 3.45 7.6 3.95 7.6 4.45 7.6 4.95 7.6"
@@ -215,25 +182,10 @@
         "0"
     ],
     "filament_start_gcode": [
-        "; filament start gcode"
+        "; Per-filament Z: added to the printer's z_offset from PRINT_START (+ = higher, - = more squish)\n; Copied from the 24 preset: tune on this printer.\nSET_GCODE_OFFSET Z_ADJUST=0.000 MOVE=1\n"
     ],
     "filament_toolchange_delay": [
         "0"
-    ],
-    "filament_tower_interface_pre_extrusion_dist": [
-        "10"
-    ],
-    "filament_tower_interface_pre_extrusion_length": [
-        "0"
-    ],
-    "filament_tower_interface_print_temp": [
-        "-1"
-    ],
-    "filament_tower_interface_purge_volume": [
-        "20"
-    ],
-    "filament_tower_ironing_area": [
-        "4"
     ],
     "filament_type": [
         "ezPC-CF"
@@ -272,16 +224,14 @@
     "idle_temperature": [
         "0"
     ],
-    "inherits": "Voron Generic TPU",
+    "inherits": "Generic PC @System",
     "internal_bridge_fan_speed": [
         "-1"
     ],
     "ironing_fan_speed": [
         "-1"
     ],
-    "long_retractions_when_ec": [
-        "0"
-    ],
+    "is_custom_defined": "0",
     "name": "K3 3DXTech ezPC-CF",
     "nozzle_temperature": [
         "300"
@@ -305,16 +255,13 @@
         "0.4157"
     ],
     "pressure_advance": [
-        "0.02"
+        "0.019"
     ],
     "reduce_fan_stop_start_freq": [
         "1"
     ],
     "required_nozzle_HRC": [
         "3"
-    ],
-    "retraction_distances_when_ec": [
-        "10"
     ],
     "slow_down_for_layer_cooling": [
         "1"
@@ -349,8 +296,5 @@
     "textured_plate_temp_initial_layer": [
         "110"
     ],
-    "version": "1.5.1.2",
-    "volumetric_speed_coefficients": [
-        ""
-    ]
+    "version": "1.5.1.2"
 }

@@ -57,7 +57,7 @@
     "hot_plate_temp_initial_layer": [
         "110"
     ],
-    "inherits": "Generic TPU @System",
+    "inherits": "Generic PC @System",
     "name": "24 YXPOLYER PC-CF",
     "nozzle_temperature": [
         "260"
@@ -183,5 +183,8 @@
     "compatible_prints": [
         "24 0.20mm PC-CF"
     ],
-    "compatible_prints_condition": ""
+    "compatible_prints_condition": "",
+    "additional_cooling_fan_speed": [
+        "100"
+    ]
 }
