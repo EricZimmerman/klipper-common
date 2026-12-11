@@ -1,7 +1,7 @@
 # OrcaSlicer presets
 
 My OrcaSlicer user presets for the three printers (backup and reference; the live copy is in Orca cloud sync).
-Snapshot 2026-12-05, OrcaSlicer 2.5.3.
+Snapshot 2026-12-11, OrcaSlicer 2.5.3.
 
 | Folder | Presets |
 |---|---|

@@ -21,12 +21,12 @@
 		"15000"
 	],
 	"bridge_angle": "0",
-	"bridge_density": "105%",
-	"bridge_flow": "1.2",
+	"bridge_density": "75%",
+	"bridge_flow": "0.9",
 	"bridge_line_width": "100%",
 	"bridge_no_support": "0",
 	"bridge_speed": [
-		"40"
+		"25"
 	],
 	"brim_ears_detection_length": "1",
 	"brim_ears_max_angle": "125",
@@ -62,7 +62,7 @@
 	"elefant_foot_compensation_layers": "1",
 	"elefant_foot_layers_density": "100%",
 	"enable_arc_fitting": "disabled",
-	"enable_extra_bridge_layer": "external_bridge_only",
+	"enable_extra_bridge_layer": "disabled",
 	"enable_mixed_color_sublayer": "0",
 	"enable_overhang_speed": [
 		"1"
@@ -176,7 +176,7 @@
 	"interlocking_orientation": "22.5",
 	"internal_bridge_angle": "0",
 	"internal_bridge_density": "100%",
-	"internal_bridge_flow": "1.2",
+	"internal_bridge_flow": "1",
 	"internal_bridge_speed": [
 		"70"
 	],

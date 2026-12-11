@@ -1,13 +1,13 @@
 {
     "bottom_shell_layers": "5",
-    "bridge_density": "105%",
-    "bridge_flow": "1.2",
+    "bridge_density": "75%",
+    "bridge_flow": "0.9",
     "bridge_speed": "25",
     "brim_type": "no_brim",
     "brim_width": "2",
     "default_acceleration": "8500",
     "default_jerk": "10",
-    "enable_extra_bridge_layer": "external_bridge_only",
+    "enable_extra_bridge_layer": "disabled",
     "from": "User",
     "infill_jerk": "10",
     "infill_wall_overlap": "15%",
@@ -19,7 +19,7 @@
     "inner_wall_jerk": "10",
     "inner_wall_line_width": "130%",
     "inner_wall_speed": "150",
-    "internal_bridge_speed": "75",
+    "internal_bridge_speed": "70",
     "internal_solid_infill_acceleration": "8500",
     "internal_solid_infill_line_width": "130%",
     "line_width": "130%",
@@ -66,5 +66,7 @@
     "compatible_printers": [
         "24 0.5"
     ],
-    "compatible_printers_condition": ""
+    "compatible_printers_condition": "",
+    "internal_bridge_density": "100%",
+    "internal_bridge_flow": "1"
 }

@@ -1,194 +1,170 @@
 {
-    "chamber_temperature": [
-        "70"
-    ],
-    "compatible_printers": [
-        "24 0.5"
-    ],
-    "default_filament_colour": [
-        "#00FF00"
-    ],
-    "enable_pressure_advance": [
-        "1",
-        "1",
-        "1",
-        "1",
-        "1",
-        "1"
-    ],
-    "eng_plate_temp": [
-        "90"
-    ],
-    "eng_plate_temp_initial_layer": [
-        "90"
-    ],
-    "fan_max_speed": [
-        "30",
-        "30",
-        "30",
-        "30",
-        "30",
-        "30"
-    ],
-    "fan_min_speed": [
-        "30",
-        "30",
-        "30",
-        "30",
-        "30",
-        "30"
-    ],
-    "filament_end_gcode": [
-        "; filament end gcode \nM106 P3 S0\n"
-    ],
-    "filament_extruder_variant": [
-        "Direct Drive Standard",
-        "Direct Drive High Flow",
-        "Direct Drive Extra High Flow",
-        "Bowden Standard",
-        "Bowden High Flow",
-        "Bowden Extra High Flow"
-    ],
-    "filament_flow_ratio": [
-        "0.977",
-        "0.977",
-        "0.977",
-        "0.977",
-        "0.977",
-        "0.977"
-    ],
-    "filament_max_volumetric_speed": [
-        "50",
-        "50",
-        "50",
-        "50",
-        "50",
-        "50"
-    ],
-    "filament_multitool_ramming": [
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-    ],
-    "filament_multitool_ramming_flow": [
-        "10",
-        "10",
-        "10",
-        "10",
-        "10",
-        "10"
-    ],
-    "filament_settings_id": [
-        "24 Fusion ABS-HT"
-    ],
-    "filament_type": [
-        "ABS"
-    ],
-    "filament_vendor": [
-        "Fusion"
-    ],
-    "from": "User",
-    "hot_plate_temp": [
-        "105"
-    ],
-    "inherits": "Generic ABS @System",
-    "name": "24 Fusion ABS-HT",
-    "nozzle_temperature": [
-        "295",
-        "295",
-        "295",
-        "295",
-        "295",
-        "295"
-    ],
-    "nozzle_temperature_initial_layer": [
-        "295",
-        "295",
-        "295",
-        "295",
-        "295",
-        "295"
-    ],
-    "overhang_fan_speed": [
-        "30"
-    ],
-    "pressure_advance": [
-        "0.014",
-        "0.014",
-        "0.014",
-        "0.014",
-        "0.014",
-        "0.014"
-    ],
-    "slow_down_min_speed": [
-        "20"
-    ],
-    "temperature_vitrification": [
-        "100"
-    ],
-    "textured_plate_temp": [
-        "90"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "90"
-    ],
-    "version": "2.1.0.0",
-    "compatible_prints": [
-        "24 0.20mm Standard",
-        "24 0.20mm Wide"
-    ],
-    "compatible_prints_condition": "",
-    "adaptive_pressure_advance": [
-        "1",
-        "1",
-        "1",
-        "1",
-        "1",
-        "1"
-    ],
-    "adaptive_pressure_advance_model": [
-        "0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
-        "0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
-        "0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
-        "0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
-        "0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
-        "0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500"
-    ],
-    "adaptive_pressure_advance_bridges": [
-        "0.0055",
-        "0.0055",
-        "0.0055",
-        "0.0055",
-        "0.0055",
-        "0.0055"
-    ],
-    "adaptive_pressure_advance_overhangs": [
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-    ],
-    "cool_plate_temp": [
-        "0"
-    ],
-    "cool_plate_temp_initial_layer": [
-        "0"
-    ],
-    "hot_plate_temp_initial_layer": [
-        "90"
-    ],
-    "fan_cooling_layer_time": [
-        "35"
-    ],
-    "nozzle_temperature_range_high": [
-        "280"
-    ],
-    "filament_start_gcode": [
-        "; Per-filament Z: added to the printer's z_offset from PRINT_START (+ = higher, - = more squish)\nSET_GCODE_OFFSET Z_ADJUST=0.000 MOVE=1\n"
-    ]
+	"adaptive_pressure_advance": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
+		"1"
+	],
+	"adaptive_pressure_advance_bridges": [
+		"0.0055",
+		"0.0055",
+		"0.0055",
+		"0.0055",
+		"0.0055",
+		"0.0055"
+	],
+	"adaptive_pressure_advance_model": [
+		"0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
+		"0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
+		"0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
+		"0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
+		"0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500",
+		"0.017,4.858,2000\n0.02,14.57,2000\n0.022,19.43,2000\n0.013,4.858,4000\n0.017,14.57,4000\n0.015,19.43,4000\n0.013,4.858,8500\n0.011,14.57,8500\n0.018,19.43,8500"
+	],
+	"chamber_temperature": [
+		"65"
+	],
+	"compatible_printers": [
+		"24 0.5"
+	],
+	"compatible_prints": [
+		"24 0.20mm Standard",
+		"24 0.20mm Wide"
+	],
+	"default_filament_colour": [
+		"#00FF00"
+	],
+	"enable_pressure_advance": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
+		"1"
+	],
+	"eng_plate_temp": [
+		"90"
+	],
+	"eng_plate_temp_initial_layer": [
+		"90"
+	],
+	"fan_cooling_layer_time": [
+		"35"
+	],
+	"fan_max_speed": [
+		"30",
+		"30",
+		"30",
+		"30",
+		"30",
+		"30"
+	],
+	"fan_min_speed": [
+		"30",
+		"30",
+		"30",
+		"30",
+		"30",
+		"30"
+	],
+	"filament_end_gcode": [
+		"; filament end gcode \nM106 P3 S0\n"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.977",
+		"0.977",
+		"0.977",
+		"0.977",
+		"0.977",
+		"0.977"
+	],
+	"filament_max_volumetric_speed": [
+		"50",
+		"50",
+		"50",
+		"50",
+		"50",
+		"50"
+	],
+	"filament_multitool_ramming": [
+		"0",
+		"0",
+		"0",
+		"0",
+		"0",
+		"0"
+	],
+	"filament_multitool_ramming_flow": [
+		"10",
+		"10",
+		"10",
+		"10",
+		"10",
+		"10"
+	],
+	"filament_settings_id": [
+		"24 Fusion ABS-HT"
+	],
+	"filament_start_gcode": [
+		"; Per-filament Z: added to the printer's z_offset from PRINT_START (+ = higher, - = more squish)\nSET_GCODE_OFFSET Z_ADJUST=0.000 MOVE=1\n"
+	],
+	"filament_vendor": [
+		"Fusion"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"105"
+	],
+	"inherits": "Generic ABS @System",
+	"name": "24 Fusion ABS-HT",
+	"nozzle_temperature": [
+		"295",
+		"295",
+		"295",
+		"295",
+		"295",
+		"295"
+	],
+	"nozzle_temperature_initial_layer": [
+		"295",
+		"295",
+		"295",
+		"295",
+		"295",
+		"295"
+	],
+	"overhang_fan_speed": [
+		"30"
+	],
+	"pressure_advance": [
+		"0.014",
+		"0.014",
+		"0.014",
+		"0.014",
+		"0.014",
+		"0.014"
+	],
+	"slow_down_min_speed": [
+		"20"
+	],
+	"temperature_vitrification": [
+		"100"
+	],
+	"textured_plate_temp": [
+		"90"
+	],
+	"textured_plate_temp_initial_layer": [
+		"90"
+	],
+	"version": "2.1.0.0"
 }
